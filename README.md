@@ -1,0 +1,2 @@
+# ArtaleGuildCompare
+ArtaleGuildCompare
